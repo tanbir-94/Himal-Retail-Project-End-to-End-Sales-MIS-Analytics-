@@ -1,0 +1,6 @@
+payment_id,payment_method,payment_status
+1,Cash,Success
+2,QR,Success
+3,Card,Success
+4,Bank Transfer,Success
+5,UPI,Failed

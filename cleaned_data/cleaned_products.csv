@@ -1,0 +1,31 @@
+product_id,product_name,category,cost_price,selling_price,status
+1,Product_1,Beverages,136,104,Active
+2,Product_2,Beverages,176,1804,Active
+3,Product_3,FMCG,555,1499,Active
+4,Product_4,Beverages,159,805,Active
+5,Product_5,FMCG,281,1564,Active
+6,Product_6,Beverages,571,1299,Active
+7,Product_7,Grocery,730,1448,Active
+8,Product_8,Grocery,626,697,Active
+9,Product_9,Grocery,177,1498,Active
+10,Product_10,Beverages,577,1646,Active
+11,Product_11,Grocery,780,2004,Active
+12,Product_12,Grocery,73,1578,Active
+13,Product_13,Grocery,715,544,Active
+14,Product_14,Grocery,172,508,Active
+15,Product_15,Grocery,674,152,Active
+16,Product_16,Grocery,504,1242,Active
+17,Product_17,Personal Care,771,1927,Active
+18,Product_18,Grocery,60,1942,Active
+19,Product_19,FMCG,67,574,Active
+20,Product_20,FMCG,234,2345,Active
+21,Product_21,Grocery,124,1482,Discontinued
+22,Product_22,Beverages,144,2278,Active
+23,Product_23,FMCG,101,1785,Discontinued
+24,Product_24,Grocery,239,2166,Active
+25,Product_25,Beverages,309,2099,Active
+26,Product_26,Grocery,557,485,Active
+27,Product_27,Grocery,199,714,Active
+28,Product_28,Personal Care,548,752,Active
+29,Product_29,Grocery,557,157,Active
+30,Product_30,Beverages,558,1474,Active
